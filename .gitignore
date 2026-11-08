@@ -1,0 +1,26 @@
+# KiCad lock files
+*.lck
+
+# KiCad user-specific project settings
+*.kicad_prl
+
+# KiCad backup files and backup directories
+*.bak
+*-bak
+*-backups/
+**/*-backups/
+
+# KiCad reports
+*.rpt
+
+# Footprint library cache
+**/fp-info-cache
+
+# Temporary files
+*~
+*.swp
+*.swo
+
+.history
+
+
