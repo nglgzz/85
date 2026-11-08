@@ -5,7 +5,7 @@
 	(uuid "2086ea54-2c9f-42f2-a8d7-a55e9464216a")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_02x05_Row_Letter_First"
+		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -16,7 +16,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 1.27 7.62 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -25,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_02x05_Row_Letter_First"
-				(at 1.27 -7.62 0)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, double row, 02x05, row letter first pin numbering scheme (pin number consists of a letter for the row and a number for the pin index in this row. a1, ..., aN; b1, ..., bN), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -79,7 +79,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_2x??_*"
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,10 +90,226 @@
 					)
 				)
 			)
-			(symbol "Conn_02x05_Row_Letter_First_1_1"
+			(symbol "Conn_01x04_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x05"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_1_1"
 				(rectangle
 					(start -1.27 6.35)
-					(end 3.81 -6.35)
+					(end 1.27 -6.35)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -157,72 +373,17 @@
 						(type none)
 					)
 				)
-				(rectangle
-					(start 3.81 5.207)
-					(end 2.54 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 2.667)
-					(end 2.54 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 0.127)
-					(end 2.54 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -2.413)
-					(end 2.54 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -4.953)
-					(end 2.54 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
 					(at -5.08 5.08 0)
 					(length 3.81)
-					(name "Pin_a1"
+					(name "Pin_1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "a1"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -233,14 +394,14 @@
 				(pin passive line
 					(at -5.08 2.54 0)
 					(length 3.81)
-					(name "Pin_a2"
+					(name "Pin_2"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "a2"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -251,14 +412,14 @@
 				(pin passive line
 					(at -5.08 0 0)
 					(length 3.81)
-					(name "Pin_a3"
+					(name "Pin_3"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "a3"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -269,14 +430,14 @@
 				(pin passive line
 					(at -5.08 -2.54 0)
 					(length 3.81)
-					(name "Pin_a4"
+					(name "Pin_4"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "a4"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -287,104 +448,14 @@
 				(pin passive line
 					(at -5.08 -5.08 0)
 					(length 3.81)
-					(name "Pin_a5"
+					(name "Pin_5"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "a5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 5.08 180)
-					(length 3.81)
-					(name "Pin_b1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "b1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 3.81)
-					(name "Pin_b2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "b2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name "Pin_b3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "b3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 3.81)
-					(name "Pin_b4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "b4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 180)
-					(length 3.81)
-					(name "Pin_b5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "b5"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -781,12 +852,6 @@
 		(uuid "2c0419a7-b607-483d-bbe5-e27b5132ce5b")
 	)
 	(junction
-		(at 153.67 142.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "37ad3e7e-f6a5-4f1f-b83a-3e0bf2d96261")
-	)
-	(junction
 		(at 114.3 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -859,12 +924,6 @@
 		(uuid "69da0cb4-15e8-449d-a393-b9b555e8a6af")
 	)
 	(junction
-		(at 163.83 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "715d6714-7fc9-455c-bf45-677aaa5f5e1f")
-	)
-	(junction
 		(at 137.16 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -875,12 +934,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8493ed6a-a90f-4ddb-9ffa-b7f7df2b95fc")
-	)
-	(junction
-		(at 153.67 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8cc9b1e9-679f-4a49-bbec-3bfc78de16a4")
 	)
 	(junction
 		(at 130.81 93.98)
@@ -895,22 +948,16 @@
 		(uuid "b4a39b5c-3df9-4576-b068-98dc98bf428e")
 	)
 	(junction
-		(at 163.83 113.03)
+		(at 163.83 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bdb3ad52-d449-464d-966d-222d617a49e8")
+		(uuid "ba90c832-6a41-457f-9658-643a4846570e")
 	)
 	(junction
 		(at 120.65 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c34be713-5123-4b12-b9a0-e3b36b261e9c")
-	)
-	(junction
-		(at 163.83 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d92592ed-1585-418e-bc94-300ada43c562")
 	)
 	(junction
 		(at 153.67 63.5)
@@ -936,10 +983,6 @@
 		(color 0 0 0 0)
 		(uuid "eec2dc70-8eea-4066-bdf7-b8b6bc6dbac8")
 	)
-	(no_connect
-		(at 218.44 104.14)
-		(uuid "03b70157-6546-4f6e-8985-7547ebed84d4")
-	)
 	(wire
 		(pts
 			(xy 153.67 81.28) (xy 153.67 82.55)
@@ -959,16 +1002,6 @@
 			(type default)
 		)
 		(uuid "03f0d2aa-1441-4268-9c30-a15336d74125")
-	)
-	(wire
-		(pts
-			(xy 218.44 96.52) (xy 224.79 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0624dfb1-59c4-453f-98ba-cdbf9efdfe08")
 	)
 	(wire
 		(pts
@@ -1002,16 +1035,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 93.98) (xy 224.79 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d5cd197-d2f3-40ba-b52e-850b40af6cc2")
-	)
-	(wire
-		(pts
 			(xy 104.14 133.35) (xy 104.14 134.62)
 		)
 		(stroke
@@ -1039,6 +1062,16 @@
 			(type default)
 		)
 		(uuid "10a9b901-4667-4811-a56c-af8028304284")
+	)
+	(wire
+		(pts
+			(xy 196.85 78.74) (xy 203.2 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1300b590-d0ff-4ebb-97d8-e7b52cf33818")
 	)
 	(wire
 		(pts
@@ -1072,7 +1105,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 142.24) (xy 153.67 142.24)
+			(xy 137.16 142.24) (xy 175.26 142.24)
 		)
 		(stroke
 			(width 0)
@@ -1122,6 +1155,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 96.52) (xy 196.85 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d74fac5-1e89-47d2-8925-eb808c7247da")
+	)
+	(wire
+		(pts
 			(xy 120.65 62.23) (xy 120.65 63.5)
 		)
 		(stroke
@@ -1139,26 +1182,6 @@
 			(type default)
 		)
 		(uuid "33f117ea-1ab6-4018-a22d-20e6ab043089")
-	)
-	(wire
-		(pts
-			(xy 200.66 93.98) (xy 205.74 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d59da01-97fd-440a-931e-8e6d5f50ba16")
-	)
-	(wire
-		(pts
-			(xy 218.44 101.6) (xy 224.79 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f6fafe2-8a08-4809-bd75-13db31728997")
 	)
 	(wire
 		(pts
@@ -1209,6 +1232,16 @@
 			(type default)
 		)
 		(uuid "4994e5f0-b9f7-4671-af29-b6ffebb1787a")
+	)
+	(wire
+		(pts
+			(xy 203.2 88.9) (xy 196.85 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50839d80-d6dc-4487-acd4-368f0466e655")
 	)
 	(wire
 		(pts
@@ -1272,26 +1305,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 100.33) (xy 153.67 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f2241a2-5b34-450f-ab6b-1ac2caccb4ba")
-	)
-	(wire
-		(pts
-			(xy 200.66 101.6) (xy 205.74 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60c78e8b-bf17-488a-93df-d57dd24866c2")
-	)
-	(wire
-		(pts
 			(xy 163.83 55.88) (xy 163.83 74.93)
 		)
 		(stroke
@@ -1342,16 +1355,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 139.7) (xy 153.67 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73516d5d-33f4-4192-b6e1-9d743df2b76f")
-	)
-	(wire
-		(pts
 			(xy 104.14 93.98) (xy 104.14 95.25)
 		)
 		(stroke
@@ -1392,13 +1395,23 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 74.93) (xy 163.83 93.98)
+			(xy 163.83 74.93) (xy 163.83 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7c0e541c-dbd6-4f86-b970-bfdd2675d645")
+		(uuid "81d9e45f-c167-4290-9c0a-4869aa398d54")
+	)
+	(wire
+		(pts
+			(xy 196.85 73.66) (xy 203.2 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81faff2d-800c-466c-ab04-b24f642b760b")
 	)
 	(wire
 		(pts
@@ -1419,6 +1432,16 @@
 			(type default)
 		)
 		(uuid "86978218-abdf-4a29-b950-3ebb1f946cb7")
+	)
+	(wire
+		(pts
+			(xy 203.2 91.44) (xy 196.85 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bc15ec4-9baf-47df-91f4-c7a73772dbcf")
 	)
 	(wire
 		(pts
@@ -1452,23 +1475,13 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 101.6) (xy 153.67 101.6)
+			(xy 137.16 101.6) (xy 175.26 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a5493927-fda3-44de-9372-785c0491cfd0")
-	)
-	(wire
-		(pts
-			(xy 218.44 99.06) (xy 224.79 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a55cc824-564b-490f-a77d-057dbb09371f")
 	)
 	(wire
 		(pts
@@ -1489,6 +1502,16 @@
 			(type default)
 		)
 		(uuid "b1e3d0b5-c6cc-4550-9ea3-72025fc7d799")
+	)
+	(wire
+		(pts
+			(xy 196.85 81.28) (xy 203.2 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2fa4d46-511f-4716-9071-3c546274f964")
 	)
 	(wire
 		(pts
@@ -1572,23 +1595,13 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 99.06) (xy 205.74 99.06)
+			(xy 203.2 93.98) (xy 196.85 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c831302c-4ac2-4a13-bbeb-86c5377f49c7")
-	)
-	(wire
-		(pts
-			(xy 200.66 104.14) (xy 205.74 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c855a261-e0f1-441b-b855-ac541f9b62c7")
+		(uuid "c62b0210-01e8-48d7-a7d3-a5bfac4ecb8c")
 	)
 	(wire
 		(pts
@@ -1632,36 +1645,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 93.98) (xy 163.83 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cef2c483-63b6-4cf3-87c2-c838839ca94a")
-	)
-	(wire
-		(pts
-			(xy 200.66 96.52) (xy 205.74 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d37bd856-a0c2-4eb6-82f3-b061c6ce7476")
-	)
-	(wire
-		(pts
-			(xy 153.67 142.24) (xy 175.26 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d55a1034-4dfa-4c08-976b-0dc35ade9b1b")
-	)
-	(wire
-		(pts
 			(xy 163.83 43.18) (xy 163.83 55.88)
 		)
 		(stroke
@@ -1682,6 +1665,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 76.2) (xy 203.2 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "def566ba-e9ce-4452-82ff-17f69433cdab")
+	)
+	(wire
+		(pts
 			(xy 104.14 113.03) (xy 104.14 114.3)
 		)
 		(stroke
@@ -1689,16 +1682,6 @@
 			(type default)
 		)
 		(uuid "e582811f-fde8-44c2-a07e-3f1f2de9c16b")
-	)
-	(wire
-		(pts
-			(xy 153.67 133.35) (xy 153.67 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e68c8dd2-bd04-42e9-9aa1-c9574d738136")
 	)
 	(wire
 		(pts
@@ -1722,16 +1705,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 101.6) (xy 175.26 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efbaf167-13fc-40f7-a9dd-c87987e907e3")
-	)
-	(wire
-		(pts
 			(xy 153.67 74.93) (xy 153.67 76.2)
 		)
 		(stroke
@@ -1739,6 +1712,16 @@
 			(type default)
 		)
 		(uuid "f0acddf4-2deb-4387-875e-a3e26eaad07d")
+	)
+	(wire
+		(pts
+			(xy 196.85 71.12) (xy 203.2 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6c793df-958c-4a89-99f0-445acd578f3f")
 	)
 	(wire
 		(pts
@@ -1750,16 +1733,6 @@
 		)
 		(uuid "fed3c860-7d42-4dfb-be85-5a59cdd9aa75")
 	)
-	(wire
-		(pts
-			(xy 153.67 93.98) (xy 153.67 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fee2fa50-4b69-42e3-87e7-87c35a13c4b2")
-	)
 	(label "row4"
 		(at 175.26 121.92 0)
 		(effects
@@ -1769,6 +1742,16 @@
 			(justify left bottom)
 		)
 		(uuid "0044d75e-6f3f-474f-bc60-abbaf91cde15")
+	)
+	(label "col2"
+		(at 196.85 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "066946bf-34f9-49e5-8d10-0513f32c36c8")
 	)
 	(label "col2"
 		(at 130.81 43.18 90)
@@ -1790,6 +1773,26 @@
 		)
 		(uuid "1d186dc0-c04b-4702-b4a5-c0233511bb92")
 	)
+	(label "col4"
+		(at 196.85 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2d6f643b-659f-4870-b976-403cb636fc37")
+	)
+	(label "col1"
+		(at 196.85 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3fb0dc48-4696-49c6-a6e6-6476c3f952a1")
+	)
 	(label "row3"
 		(at 175.26 101.6 0)
 		(effects
@@ -1799,16 +1802,6 @@
 			(justify left bottom)
 		)
 		(uuid "41177f5b-a143-4ffd-b2a5-59824cec05e3")
-	)
-	(label "col3"
-		(at 224.79 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5534ee4e-eae8-4d67-b149-8f40a65cd28c")
 	)
 	(label "row2"
 		(at 175.26 82.55 0)
@@ -1820,35 +1813,15 @@
 		)
 		(uuid "656682e8-d61c-4c23-b487-8e0dcbb03f3e")
 	)
-	(label "row5"
-		(at 200.66 104.14 0)
+	(label "row4"
+		(at 196.85 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "6977576a-8ad9-45cd-8fc3-b6d657fc55c7")
-	)
-	(label "col1"
-		(at 224.79 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6a9598da-3f52-4b9e-825b-6d847faf867f")
-	)
-	(label "row1"
-		(at 200.66 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7c8f5dcd-cd36-4bbb-8c6e-f3d4d7c75f12")
+		(uuid "743ae2b6-a65b-4861-b311-43365fab06ab")
 	)
 	(label "col1"
 		(at 114.3 43.18 90)
@@ -1859,16 +1832,6 @@
 			(justify left bottom)
 		)
 		(uuid "85649b5f-df41-4fb9-81cc-5adb923185b0")
-	)
-	(label "col4"
-		(at 224.79 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a075edff-e8e1-49ce-b01d-7445952044e7")
 	)
 	(label "row5"
 		(at 175.26 142.24 0)
@@ -1890,25 +1853,25 @@
 		)
 		(uuid "bcbb72cc-4786-4838-9b48-4563045441a6")
 	)
-	(label "row4"
-		(at 200.66 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bdc7d0ef-9d27-4826-b3fa-5e92cbf9f75d")
-	)
 	(label "row3"
-		(at 200.66 99.06 0)
+		(at 196.85 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "bfdd3ef8-4e4c-4df6-baa1-1f5d8194afc2")
+		(uuid "bdaa4991-6b41-4a62-b189-18f0a0ba465f")
+	)
+	(label "col3"
+		(at 196.85 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd29b3a9-bfcd-4edc-a72d-e07819d404ff")
 	)
 	(label "col3"
 		(at 147.32 43.18 90)
@@ -1920,25 +1883,35 @@
 		)
 		(uuid "d1259955-6e3d-4b06-a95c-770872d8626c")
 	)
-	(label "col2"
-		(at 224.79 96.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f5a083c9-d351-4744-a155-3548e47fbc3a")
-	)
 	(label "row2"
-		(at 200.66 96.52 0)
+		(at 196.85 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "fb7508ab-be84-463d-ba24-5f027c443659")
+		(uuid "d2aa8a8f-39a3-4ca5-966f-a8a4e7097158")
+	)
+	(label "row5"
+		(at 196.85 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df97a99f-2d16-45b7-9ed8-509fa7505889")
+	)
+	(label "row1"
+		(at 196.85 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5d2ec35-635f-4bbd-8c08-a832a69b4eb0")
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
@@ -1952,7 +1925,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "024851ae-66b2-4e2f-a3a2-d34d735f989b")
-		(property "Reference" "SW89"
+		(property "Reference" "SW85"
 			(at 142.24 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1972,7 +1945,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 142.24 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -2014,7 +1987,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW89")
+					(reference "SW85")
 					(unit 1)
 				)
 			)
@@ -2031,7 +2004,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "05de6c8e-5ba6-429e-8f8d-7e1eb3b07566")
-		(property "Reference" "D76"
+		(property "Reference" "D73"
 			(at 118.11 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2053,7 +2026,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 120.65 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -2117,7 +2090,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D76")
+					(reference "D73")
 					(unit 1)
 				)
 			)
@@ -2134,7 +2107,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07263e8c-f7ce-4047-884f-2caba356aa8c")
-		(property "Reference" "D80"
+		(property "Reference" "D77"
 			(at 118.11 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2156,7 +2129,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 120.65 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -2220,7 +2193,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D80")
+					(reference "D77")
 					(unit 1)
 				)
 			)
@@ -2237,7 +2210,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1be92ef9-3df9-409e-8da7-0a8ac56288a1")
-		(property "Reference" "D84"
+		(property "Reference" "D80"
 			(at 118.11 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2259,7 +2232,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 120.65 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -2323,7 +2296,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D84")
+					(reference "D80")
 					(unit 1)
 				)
 			)
@@ -2341,7 +2314,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "315d0681-fd68-404f-a243-489b85a1541a")
-		(property "Reference" "SW83"
+		(property "Reference" "SW79"
 			(at 109.22 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2361,7 +2334,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 109.22 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2403,7 +2376,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW83")
+					(reference "SW79")
 					(unit 1)
 				)
 			)
@@ -2421,7 +2394,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "38484486-4bad-4516-8453-a539693dd1c4")
-		(property "Reference" "SW84"
+		(property "Reference" "SW80"
 			(at 125.73 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2441,7 +2414,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 125.73 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2483,7 +2456,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW84")
+					(reference "SW80")
 					(unit 1)
 				)
 			)
@@ -2500,7 +2473,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a75f073-1c72-4573-a339-4e896018ded0")
-		(property "Reference" "D83"
+		(property "Reference" "D79"
 			(at 101.6 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2522,7 +2495,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 104.14 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -2586,7 +2559,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D83")
+					(reference "D79")
 					(unit 1)
 				)
 			)
@@ -2604,7 +2577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3b562031-8d11-40fa-bf9d-fcda23d2b29f")
-		(property "Reference" "SW85"
+		(property "Reference" "SW81"
 			(at 142.24 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2624,7 +2597,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 142.24 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2666,7 +2639,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW85")
+					(reference "SW81")
 					(unit 1)
 				)
 			)
@@ -2684,7 +2657,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d56ee28-a630-48ee-96d6-a81b0cd8a736")
-		(property "Reference" "SW76"
+		(property "Reference" "SW73"
 			(at 125.73 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2704,7 +2677,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 125.73 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2746,7 +2719,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW76")
+					(reference "SW73")
 					(unit 1)
 				)
 			)
@@ -2763,7 +2736,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "415f0bd3-db0e-4b5c-acd8-691dceffa9c6")
-		(property "Reference" "D77"
+		(property "Reference" "D74"
 			(at 134.62 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2785,7 +2758,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 137.16 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -2849,7 +2822,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D77")
+					(reference "D74")
 					(unit 1)
 				)
 			)
@@ -2867,7 +2840,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "58bdba3f-479e-41ab-bf5f-1d67f46ad519")
-		(property "Reference" "SW77"
+		(property "Reference" "SW74"
 			(at 142.24 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2887,7 +2860,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 142.24 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2929,7 +2902,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW77")
+					(reference "SW74")
 					(unit 1)
 				)
 			)
@@ -2946,7 +2919,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6279df5c-7443-4944-8a70-06b09928d2e1")
-		(property "Reference" "D73"
+		(property "Reference" "D70"
 			(at 134.62 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2968,7 +2941,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 137.16 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -3032,7 +3005,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D73")
+					(reference "D70")
 					(unit 1)
 				)
 			)
@@ -3049,7 +3022,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65bec592-b389-4217-b1a4-a3e2c4c020ca")
-		(property "Reference" "D74"
+		(property "Reference" "D71"
 			(at 151.13 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3071,7 +3044,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 153.67 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -3135,7 +3108,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D74")
+					(reference "D71")
 					(unit 1)
 				)
 			)
@@ -3152,7 +3125,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ab51a7c-2f32-4480-a5c2-85060bd35d16")
-		(property "Reference" "D85"
+		(property "Reference" "D81"
 			(at 134.62 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3174,7 +3147,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 137.16 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -3238,7 +3211,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D85")
+					(reference "D81")
 					(unit 1)
 				)
 			)
@@ -3255,7 +3228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fc28814-1127-47e5-882c-33df9dd7a9e5")
-		(property "Reference" "D75"
+		(property "Reference" "D72"
 			(at 101.6 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3277,7 +3250,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 104.14 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -3341,7 +3314,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D75")
+					(reference "D72")
 					(unit 1)
 				)
 			)
@@ -3358,7 +3331,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b9292bd-9d72-4aca-a7ad-0fceb55959f3")
-		(property "Reference" "D79"
+		(property "Reference" "D76"
 			(at 101.6 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3380,7 +3353,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 104.14 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -3444,7 +3417,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D79")
+					(reference "D76")
 					(unit 1)
 				)
 			)
@@ -3461,7 +3434,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8479ccc6-8047-41a2-b942-250fccc22e78")
-		(property "Reference" "D89"
+		(property "Reference" "D85"
 			(at 134.62 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3483,7 +3456,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 137.16 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -3547,7 +3520,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D89")
+					(reference "D85")
 					(unit 1)
 				)
 			)
@@ -3564,7 +3537,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "861135c7-fa61-48c2-b2a9-c695127144f4")
-		(property "Reference" "D86"
+		(property "Reference" "D82"
 			(at 151.13 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3586,7 +3559,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 153.67 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -3650,87 +3623,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D86")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 158.75 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8be46af6-7f2b-4360-9773-aa3fa75e8198")
-		(property "Reference" "SW82"
-			(at 158.75 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 158.75 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 158.75 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 158.75 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1fdf8fde-1e96-4cf0-85c7-1d576665bfe9")
-		)
-		(pin "2"
-			(uuid "b6b127f3-0a9a-4bf2-a91f-2fee3a2c0c16")
-		)
-		(instances
-			(project "big-keyboard"
-				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW82")
+					(reference "D82")
 					(unit 1)
 				)
 			)
@@ -3748,7 +3641,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8caec166-3338-495e-af7b-ca66c5f3cbc3")
-		(property "Reference" "SW80"
+		(property "Reference" "SW77"
 			(at 125.73 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3768,7 +3661,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 125.73 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3810,7 +3703,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW80")
+					(reference "SW77")
 					(unit 1)
 				)
 			)
@@ -3828,7 +3721,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d025598-2d34-4e39-abfa-789c95c77ca1")
-		(property "Reference" "SW74"
+		(property "Reference" "SW71"
 			(at 158.75 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3848,7 +3741,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 158.75 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -3890,7 +3783,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW74")
+					(reference "SW71")
 					(unit 1)
 				)
 			)
@@ -3908,7 +3801,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ff9da06-dafb-4c92-8a5d-ff1b2b1f9034")
-		(property "Reference" "SW73"
+		(property "Reference" "SW70"
 			(at 142.24 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3928,7 +3821,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 142.24 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -3970,7 +3863,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW73")
+					(reference "SW70")
 					(unit 1)
 				)
 			)
@@ -3988,7 +3881,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "951b295e-ce41-4668-8fa1-f43bda5a27be")
-		(property "Reference" "SW79"
+		(property "Reference" "SW76"
 			(at 109.22 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4008,7 +3901,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 109.22 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4050,7 +3943,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW79")
+					(reference "SW76")
 					(unit 1)
 				)
 			)
@@ -4068,7 +3961,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bf47011-e261-4ec3-97ea-7cf66aba3770")
-		(property "Reference" "SW88"
+		(property "Reference" "SW84"
 			(at 125.73 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4088,7 +3981,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 125.73 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -4130,7 +4023,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW88")
+					(reference "SW84")
 					(unit 1)
 				)
 			)
@@ -4147,7 +4040,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fc1ec6a-1625-4ad4-ac74-7c923987957d")
-		(property "Reference" "D78"
+		(property "Reference" "D75"
 			(at 151.13 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4169,7 +4062,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 153.67 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -4233,7 +4126,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D78")
+					(reference "D75")
 					(unit 1)
 				)
 			)
@@ -4251,7 +4144,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aef358a3-fd02-49e2-954b-ecdb8a36e130")
-		(property "Reference" "SW78"
+		(property "Reference" "SW75"
 			(at 158.75 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4271,7 +4164,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_2.00u_PCB"
 			(at 158.75 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4313,7 +4206,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW78")
+					(reference "SW75")
 					(unit 1)
 				)
 			)
@@ -4331,7 +4224,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b13494cb-b6a0-4c30-8438-2e957ecdd574")
-		(property "Reference" "SW75"
+		(property "Reference" "SW72"
 			(at 109.22 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4351,7 +4244,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 109.22 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4393,7 +4286,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW75")
+					(reference "SW72")
 					(unit 1)
 				)
 			)
@@ -4410,7 +4303,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6d15f64-7b05-48b7-bb9f-76a082f2432b")
-		(property "Reference" "D71"
+		(property "Reference" "D68"
 			(at 101.6 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4432,7 +4325,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 104.14 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -4496,7 +4389,95 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D71")
+					(reference "D68")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 208.28 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bbb71190-3d5a-451b-9419-0b8d5afc4e21")
+		(property "Reference" "J4"
+			(at 210.82 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NUMPAD_COLS"
+			(at 210.82 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 208.28 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 208.28 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1327c86f-26d3-4858-8dc4-14bf6f4daa73")
+		)
+		(pin "4"
+			(uuid "0e4741e6-2148-4a6e-8881-daa0fcc046db")
+		)
+		(pin "2"
+			(uuid "a1d5c08a-ce9e-4e6b-8a38-3db33b6ea716")
+		)
+		(pin "3"
+			(uuid "9c955e6f-93c4-414c-8137-f8a964f47a44")
+		)
+		(instances
+			(project "big-keyboard"
+				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -4514,7 +4495,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd4f309e-f535-49d4-9e87-6be9c3f5e4e4")
-		(property "Reference" "SW87"
+		(property "Reference" "SW83"
 			(at 109.22 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4534,7 +4515,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 109.22 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -4576,191 +4557,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW87")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 158.75 133.35 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "be1a7709-01ed-4289-8800-afd2da46791f")
-		(property "Reference" "SW90"
-			(at 158.75 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 158.75 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 158.75 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 158.75 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0a382c80-60fe-4115-a4f7-d4d27cb3a4ae")
-		)
-		(pin "2"
-			(uuid "b50604ef-5b68-4902-a11f-9ce3c3287e0b")
-		)
-		(instances
-			(project "big-keyboard"
-				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW90")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_02x05_Row_Letter_First")
-		(at 210.82 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c15eb9af-8b07-46e0-931b-0717d1c4d863")
-		(property "Reference" "J3"
-			(at 212.09 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NUMPAD"
-			(at 212.09 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, double row, 02x05, row letter first pin numbering scheme (pin number consists of a letter for the row and a number for the pin index in this row. a1, ..., aN; b1, ..., bN), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 210.82 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "b2"
-			(uuid "df9a76b5-e539-4747-87f9-0a1a5be9d745")
-		)
-		(pin "a1"
-			(uuid "af870acf-774f-4979-b17b-8bb6477fc00e")
-		)
-		(pin "a2"
-			(uuid "fb9f270d-ce7c-4ed0-898b-a1838c10f9ff")
-		)
-		(pin "a5"
-			(uuid "e063e380-6653-48f4-b4ab-e51ca75c40f1")
-		)
-		(pin "b1"
-			(uuid "5d52f228-555a-43d7-a30e-5300b66d6fef")
-		)
-		(pin "b5"
-			(uuid "c32fc767-caf6-4eba-a3b4-0a8ad44e08f0")
-		)
-		(pin "b3"
-			(uuid "a1be609e-82da-42b2-bf60-b552f0d898ea")
-		)
-		(pin "a4"
-			(uuid "b5f88f43-0e50-4b46-b55f-ec13646b440d")
-		)
-		(pin "a3"
-			(uuid "3426c734-8951-47ed-a67a-e9cdbda26481")
-		)
-		(pin "b4"
-			(uuid "e0b13348-bdcb-4eb7-87a9-c88429acb9b1")
-		)
-		(instances
-			(project "big-keyboard"
-				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "J3")
+					(reference "SW83")
 					(unit 1)
 				)
 			)
@@ -4778,7 +4575,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c90c4fc0-3289-4672-a9a6-0cf8ab81f174")
-		(property "Reference" "SW81"
+		(property "Reference" "SW78"
 			(at 142.24 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4798,7 +4595,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 142.24 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4840,7 +4637,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW81")
+					(reference "SW78")
 					(unit 1)
 				)
 			)
@@ -4858,7 +4655,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cbd1a49c-c07f-488e-a34c-648a97aec4e1")
-		(property "Reference" "SW86"
+		(property "Reference" "SW82"
 			(at 158.75 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4878,7 +4675,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_2.00u_PCB"
 			(at 158.75 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -4920,7 +4717,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW86")
+					(reference "SW82")
 					(unit 1)
 				)
 			)
@@ -4938,7 +4735,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db1635f2-9e6a-480f-861b-899ed67d83f9")
-		(property "Reference" "SW71"
+		(property "Reference" "SW68"
 			(at 109.22 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4958,7 +4755,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 109.22 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5000,7 +4797,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW71")
+					(reference "SW68")
 					(unit 1)
 				)
 			)
@@ -5017,7 +4814,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd06fdec-d8db-403f-9a18-40e90473fa0b")
-		(property "Reference" "D72"
+		(property "Reference" "D69"
 			(at 118.11 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5039,7 +4836,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 120.65 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -5103,7 +4900,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D72")
+					(reference "D69")
 					(unit 1)
 				)
 			)
@@ -5121,7 +4918,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1061a01-d638-4ef7-b9d3-ad23127edc45")
-		(property "Reference" "SW72"
+		(property "Reference" "SW69"
 			(at 125.73 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5141,7 +4938,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 			(at 125.73 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5183,7 +4980,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "SW72")
+					(reference "SW69")
 					(unit 1)
 				)
 			)
@@ -5200,7 +4997,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1e794a3-29db-4664-89a3-7c03b63d3ea4")
-		(property "Reference" "D88"
+		(property "Reference" "D84"
 			(at 118.11 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5222,7 +5019,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 120.65 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -5286,7 +5083,98 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D88")
+					(reference "D84")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 208.28 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e52aaf0f-92b8-479a-b9f1-c4d606664506")
+		(property "Reference" "J3"
+			(at 210.82 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NUMPAD_ROWS"
+			(at 210.82 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+			(at 208.28 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 208.28 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "7f57f9c5-795c-4b47-bafd-a67d7940bd45")
+		)
+		(pin "5"
+			(uuid "d540b6e0-c73e-40a4-8c96-e25e223ee3b1")
+		)
+		(pin "4"
+			(uuid "fb005044-93d3-43ce-bb7a-b0dd397afb6a")
+		)
+		(pin "2"
+			(uuid "fac86fcc-288d-4579-9d04-0c111e25db03")
+		)
+		(pin "1"
+			(uuid "7d970890-b46a-4dde-a13f-37f70d4cd6aa")
+		)
+		(instances
+			(project "big-keyboard"
+				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -5303,7 +5191,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eeec653c-855d-4e42-9cf0-2da6528a4170")
-		(property "Reference" "D87"
+		(property "Reference" "D83"
 			(at 101.6 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5325,7 +5213,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 104.14 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -5389,7 +5277,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D87")
+					(reference "D83")
 					(unit 1)
 				)
 			)
@@ -5406,7 +5294,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f665a3d0-9671-42bf-8d15-4ae6646fc152")
-		(property "Reference" "D81"
+		(property "Reference" "D78"
 			(at 134.62 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5428,7 +5316,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 137.16 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -5492,213 +5380,7 @@
 		(instances
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D81")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Small")
-		(at 153.67 137.16 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f86e939c-2008-4a22-b791-4faed3c3a2c0")
-		(property "Reference" "D90"
-			(at 151.13 135.89 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "D"
-			(at 151.13 138.43 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 153.67 137.16 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 137.16 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode, small symbol"
-			(at 153.67 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 153.67 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 153.67 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4cbfd682-1713-4588-8af4-17d9fd871609")
-		)
-		(pin "1"
-			(uuid "2e4333a1-26b1-4d70-b8e0-6c406f658fa4")
-		)
-		(instances
-			(project "big-keyboard"
-				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D90")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Small")
-		(at 153.67 97.79 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fa1c7976-0310-407c-b1d5-390788ff1d4c")
-		(property "Reference" "D82"
-			(at 151.13 96.52 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "D"
-			(at 151.13 99.06 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 153.67 97.79 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 97.79 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode, small symbol"
-			(at 153.67 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 153.67 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 153.67 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "98acb311-6186-4f9f-8b6d-b703b478747e")
-		)
-		(pin "1"
-			(uuid "eda30315-03ce-48aa-837c-0b7f5b14a170")
-		)
-		(instances
-			(project "big-keyboard"
-				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3/75a8bf8b-32b2-4257-aa0c-a0f1d00029ed"
-					(reference "D82")
+					(reference "D78")
 					(unit 1)
 				)
 			)
