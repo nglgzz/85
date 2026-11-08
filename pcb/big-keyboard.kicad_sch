@@ -250,7 +250,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_02x07_Top_Bottom"
+		(symbol "Connector_Generic:Conn_01x07"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -261,7 +261,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 1.27 10.16 0)
+				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -270,8 +270,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_02x07_Top_Bottom"
-				(at 1.27 -10.16 0)
+			(property "Value" "Conn_01x07"
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -302,7 +302,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, double row, 02x07, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -324,7 +324,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_2x??_*"
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -335,10 +335,10 @@
 					)
 				)
 			)
-			(symbol "Conn_02x07_Top_Bottom_1_1"
+			(symbol "Conn_01x07_1_1"
 				(rectangle
 					(start -1.27 8.89)
-					(end 3.81 -8.89)
+					(end 1.27 -8.89)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -416,83 +416,6 @@
 				(rectangle
 					(start -1.27 -7.493)
 					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 7.747)
-					(end 2.54 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 5.207)
-					(end 2.54 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 2.667)
-					(end 2.54 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 0.127)
-					(end 2.54 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -2.413)
-					(end 2.54 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -4.953)
-					(end 2.54 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -7.493)
-					(end 2.54 -7.747)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -620,132 +543,6 @@
 						)
 					)
 					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 7.62 180)
-					(length 3.81)
-					(name "Pin_8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 5.08 180)
-					(length 3.81)
-					(name "Pin_9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 3.81)
-					(name "Pin_10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name "Pin_11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 3.81)
-					(name "Pin_12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 180)
-					(length 3.81)
-					(name "Pin_13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -7.62 180)
-					(length 3.81)
-					(name "Pin_14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2043,7 +1840,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 163.83) (xy 53.34 163.83)
+			(xy 55.88 153.67) (xy 60.96 153.67)
 		)
 		(stroke
 			(width 0)
@@ -2113,7 +1910,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 168.91) (xy 53.34 168.91)
+			(xy 55.88 158.75) (xy 60.96 158.75)
 		)
 		(stroke
 			(width 0)
@@ -2140,6 +1937,16 @@
 			(type default)
 		)
 		(uuid "1d14271f-270b-4256-a81b-f6603ffa1551")
+	)
+	(wire
+		(pts
+			(xy 105.41 170.18) (xy 99.06 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dad2147-13a6-4285-8ac0-62ce0786eb22")
 	)
 	(wire
 		(pts
@@ -2230,16 +2037,6 @@
 			(type default)
 		)
 		(uuid "25ce8cdc-94a0-4b74-a705-f32adfed1523")
-	)
-	(wire
-		(pts
-			(xy 71.12 168.91) (xy 76.2 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2680ed32-881e-449d-a5ee-0e1bb3034d7f")
 	)
 	(wire
 		(pts
@@ -2380,6 +2177,16 @@
 			(type default)
 		)
 		(uuid "38fbc976-2611-4d60-993f-d9985e0aa961")
+	)
+	(wire
+		(pts
+			(xy 55.88 172.72) (xy 60.96 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ab448cb-6c6f-4098-9596-d47b0dab022e")
 	)
 	(wire
 		(pts
@@ -2633,16 +2440,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 163.83) (xy 76.2 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "523205a1-b8a1-4725-abe2-0176513fae87")
-	)
-	(wire
-		(pts
 			(xy 198.12 66.04) (xy 214.63 66.04)
 		)
 		(stroke
@@ -2833,16 +2630,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 166.37) (xy 88.9 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "622e6dfa-e715-4df8-b51f-839e85f6000c")
-	)
-	(wire
-		(pts
 			(xy 82.55 105.41) (xy 99.06 105.41)
 		)
 		(stroke
@@ -2850,6 +2637,16 @@
 			(type default)
 		)
 		(uuid "627de24d-3ac1-45c2-8ac5-73e08b6b36b8")
+	)
+	(wire
+		(pts
+			(xy 105.41 180.34) (xy 99.06 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "650f8a3b-bf9e-4d65-9902-287b216e639d")
 	)
 	(wire
 		(pts
@@ -3013,6 +2810,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 170.18) (xy 60.96 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d28cf44-bacc-48bf-938e-37479845a0c7")
+	)
+	(wire
+		(pts
 			(xy 231.14 77.47) (xy 231.14 78.74)
 		)
 		(stroke
@@ -3113,6 +2920,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 175.26) (xy 99.06 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7457501d-44a1-49bd-8a50-56b3935240c7")
+	)
+	(wire
+		(pts
 			(xy 59.69 39.37) (xy 59.69 77.47)
 		)
 		(stroke
@@ -3150,16 +2967,6 @@
 			(type default)
 		)
 		(uuid "799e6aba-6844-4bc4-87a0-b4998e86852b")
-	)
-	(wire
-		(pts
-			(xy 95.25 168.91) (xy 88.9 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a8eef32-31ac-48b8-a031-10a3d41bbdd1")
 	)
 	(wire
 		(pts
@@ -3213,16 +3020,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 171.45) (xy 88.9 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80645b8f-fad8-43cf-9170-2e2d7c822b11")
-	)
-	(wire
-		(pts
 			(xy 165.1 105.41) (xy 181.61 105.41)
 		)
 		(stroke
@@ -3263,6 +3060,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 172.72) (xy 99.06 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "849166ad-447f-464b-a80e-8a77422773bf")
+	)
+	(wire
+		(pts
 			(xy 148.59 64.77) (xy 148.59 66.04)
 		)
 		(stroke
@@ -3270,6 +3077,16 @@
 			(type default)
 		)
 		(uuid "84ce42a7-32ab-4000-87ae-6b7de0772da5")
+	)
+	(wire
+		(pts
+			(xy 55.88 177.8) (xy 60.96 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86b27b38-82e6-4ede-ae69-45ff83af5493")
 	)
 	(wire
 		(pts
@@ -3343,6 +3160,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 185.42) (xy 60.96 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f6291c6-e0b2-49f8-a52f-fee5d14e25ef")
+	)
+	(wire
+		(pts
 			(xy 115.57 58.42) (xy 115.57 59.69)
 		)
 		(stroke
@@ -3350,16 +3177,6 @@
 			(type default)
 		)
 		(uuid "90dd931e-87dd-42c9-8558-b946c07c1315")
-	)
-	(wire
-		(pts
-			(xy 71.12 166.37) (xy 76.2 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91195291-51b9-45d2-9046-927090558489")
 	)
 	(wire
 		(pts
@@ -3480,16 +3297,6 @@
 			(type default)
 		)
 		(uuid "9c785a69-1d3a-4033-a361-cfc69bc19655")
-	)
-	(wire
-		(pts
-			(xy 71.12 176.53) (xy 76.2 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cd3d692-dfc1-4153-b6e1-4e553126717f")
 	)
 	(wire
 		(pts
@@ -3623,6 +3430,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 177.8) (xy 99.06 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4dd55eb-eee4-43cb-bb0c-43f22fc83e3d")
+	)
+	(wire
+		(pts
 			(xy 115.57 66.04) (xy 132.08 66.04)
 		)
 		(stroke
@@ -3640,16 +3457,6 @@
 			(type default)
 		)
 		(uuid "a6cd9f88-018a-45e9-9e79-eefdf8cd9ece")
-	)
-	(wire
-		(pts
-			(xy 95.25 161.29) (xy 88.9 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a70ce6a3-9f51-41d0-9d2c-aa3df5045455")
 	)
 	(wire
 		(pts
@@ -3743,6 +3550,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 175.26) (xy 60.96 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b11be567-3cd4-4985-8ebc-61909ff1f9d2")
+	)
+	(wire
+		(pts
 			(xy 231.14 46.99) (xy 247.65 46.99)
 		)
 		(stroke
@@ -3813,7 +3630,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 166.37) (xy 53.34 166.37)
+			(xy 55.88 156.21) (xy 60.96 156.21)
 		)
 		(stroke
 			(width 0)
@@ -3883,6 +3700,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 180.34) (xy 60.96 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2299410-544f-47eb-9cff-c338430c2da9")
+	)
+	(wire
+		(pts
 			(xy 49.53 58.42) (xy 49.53 59.69)
 		)
 		(stroke
@@ -3940,16 +3767,6 @@
 			(type default)
 		)
 		(uuid "c994c602-7ce0-44c3-b0b3-2ecf0bca612e")
-	)
-	(wire
-		(pts
-			(xy 95.25 176.53) (xy 88.9 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9c65c7e-8749-4d23-96a5-99a5c0b829a5")
 	)
 	(wire
 		(pts
@@ -4133,17 +3950,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 161.29) (xy 76.2 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8eea8b9-cb5c-4b2b-88e5-b954798df481")
-	)
-	(wire
-		(pts
-			(xy 48.26 171.45) (xy 53.34 171.45)
+			(xy 55.88 161.29) (xy 60.96 161.29)
 		)
 		(stroke
 			(width 0)
@@ -4223,6 +4030,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 182.88) (xy 60.96 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df009a91-9252-42e4-8a2b-7386204d089e")
+	)
+	(wire
+		(pts
 			(xy 158.75 39.37) (xy 158.75 58.42)
 		)
 		(stroke
@@ -4273,16 +4090,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 173.99) (xy 88.9 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e09d4b68-672e-4e4c-8d49-a68b05ea6391")
-	)
-	(wire
-		(pts
 			(xy 59.69 77.47) (xy 59.69 116.84)
 		)
 		(stroke
@@ -4300,16 +4107,6 @@
 			(type default)
 		)
 		(uuid "e0e54948-62a2-494d-86ef-8e51031088a4")
-	)
-	(wire
-		(pts
-			(xy 71.12 171.45) (xy 76.2 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e181c519-cb82-4ddc-b0b3-a61b150c3bd7")
 	)
 	(wire
 		(pts
@@ -4393,7 +4190,17 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 173.99) (xy 53.34 173.99)
+			(xy 105.41 185.42) (xy 99.06 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb4ec797-356e-4313-827d-d7d33b4c4d7c")
+	)
+	(wire
+		(pts
+			(xy 55.88 163.83) (xy 60.96 163.83)
 		)
 		(stroke
 			(width 0)
@@ -4440,16 +4247,6 @@
 			(type default)
 		)
 		(uuid "ed4a752e-8364-469a-8004-b6fc6dcba0e7")
-	)
-	(wire
-		(pts
-			(xy 71.12 173.99) (xy 76.2 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eecd253c-2164-413a-b03f-738f89d7cc24")
 	)
 	(wire
 		(pts
@@ -4513,6 +4310,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 182.88) (xy 99.06 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f57819f0-08a3-4a11-b087-b1d35f2b6ba6")
+	)
+	(wire
+		(pts
 			(xy 198.12 116.84) (xy 198.12 118.11)
 		)
 		(stroke
@@ -4573,16 +4380,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 163.83) (xy 88.9 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff49f0a2-b293-45f9-9793-50e504d9a3ef")
-	)
-	(wire
-		(pts
 			(xy 99.06 58.42) (xy 99.06 59.69)
 		)
 		(stroke
@@ -4602,7 +4399,7 @@
 		(uuid "ff9f568e-9fe5-41a0-9416-0120f42cd8ab")
 	)
 	(label "row2"
-		(at 48.26 166.37 0)
+		(at 55.88 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4611,25 +4408,15 @@
 		)
 		(uuid "060eb2b7-afd8-4eee-8da7-0d877cdfb0fe")
 	)
-	(label "col2"
-		(at 71.12 163.83 0)
+	(label "col8"
+		(at 105.41 170.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "0cf58d5d-2de6-4227-977f-46138586dd70")
-	)
-	(label "col5"
-		(at 71.12 171.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "13b6c0ba-891d-4def-9341-f34bf9708c53")
+		(uuid "115d576c-499f-489d-b634-4bdc9ff4ac8c")
 	)
 	(label "col2"
 		(at 59.69 26.67 90)
@@ -4651,6 +4438,16 @@
 		)
 		(uuid "16939d76-c8f7-4e08-a0c7-0fe6624c6d13")
 	)
+	(label "col4"
+		(at 55.88 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a059fbb-767b-4ec7-aca4-a7755784866e")
+	)
 	(label "col6"
 		(at 125.73 26.67 90)
 		(effects
@@ -4671,16 +4468,6 @@
 		)
 		(uuid "1b3ee529-a62c-4db0-8f57-dc5da9e19b01")
 	)
-	(label "col11"
-		(at 95.25 168.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2eef0f1e-560a-4061-b57c-23b1b641c82f")
-	)
 	(label "row4"
 		(at 264.16 105.41 0)
 		(effects
@@ -4690,6 +4477,16 @@
 			(justify left bottom)
 		)
 		(uuid "388bdefc-a13f-48ef-b1cf-598164b30b8b")
+	)
+	(label "col10"
+		(at 105.41 175.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3f5a88b3-9127-4404-8d94-ae201fda7bf3")
 	)
 	(label "row5"
 		(at 264.16 125.73 0)
@@ -4721,45 +4518,15 @@
 		)
 		(uuid "498aebf2-bafc-43c7-9f98-7abbbec47ca8")
 	)
-	(label "col4"
-		(at 71.12 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "49f293c3-4f80-47a9-a727-7e3e6ee1ce04")
-	)
-	(label "col10"
-		(at 95.25 166.37 180)
+	(label "col11"
+		(at 105.41 177.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "4ab3a77e-d3ad-4d54-a04b-15b21876f646")
-	)
-	(label "col9"
-		(at 95.25 163.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "58efc906-2719-4c16-8fed-2bcf5dc77c78")
-	)
-	(label "col7"
-		(at 71.12 176.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "59c56dc2-0763-48f8-b899-e06ce38df586")
+		(uuid "4d37dffa-71db-4584-b921-a8e834a1658f")
 	)
 	(label "col13"
 		(at 241.3 26.67 90)
@@ -4791,28 +4558,28 @@
 		)
 		(uuid "620fa806-95b8-4760-a866-9dd499ef03fe")
 	)
-	(label "col12"
-		(at 95.25 171.45 180)
+	(label "col5"
+		(at 55.88 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "62d49c93-4a67-4d63-9652-1eeebcdd8e6a")
+		(uuid "68e06a00-6ffd-40f8-899e-aa9cc6c0b9a8")
 	)
-	(label "col14"
-		(at 95.25 176.53 180)
+	(label "col7"
+		(at 55.88 185.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "779d5ee4-e3a1-4ce6-a7d9-0842959345f6")
+		(uuid "76c53150-529d-4753-aa2d-141e5bb92197")
 	)
 	(label "row3"
-		(at 48.26 168.91 0)
+		(at 55.88 158.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4831,18 +4598,8 @@
 		)
 		(uuid "7f10c92f-c431-47b5-a8a8-7a37f2d2fb98")
 	)
-	(label "col1"
-		(at 71.12 161.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "82448fed-824d-4ff5-81ea-e5f6b2f3a5fd")
-	)
 	(label "row5"
-		(at 48.26 173.99 0)
+		(at 55.88 163.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4850,6 +4607,26 @@
 			(justify left bottom)
 		)
 		(uuid "85ae7b9d-ecb7-4c7e-b69c-3a37571073de")
+	)
+	(label "col13"
+		(at 105.41 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "86ae185d-d27b-4ff4-914b-c6b24ca63578")
+	)
+	(label "col2"
+		(at 55.88 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87471dbc-6ac4-4996-9e5d-f397157108ee")
 	)
 	(label "col12"
 		(at 224.79 26.67 90)
@@ -4861,8 +4638,18 @@
 		)
 		(uuid "8acb43d6-4f3b-419f-962c-b1bfcf3d55e1")
 	)
+	(label "col14"
+		(at 105.41 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8c9dd60e-3378-4e3e-a57e-cec272bbd205")
+	)
 	(label "row4"
-		(at 48.26 171.45 0)
+		(at 55.88 161.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4871,15 +4658,15 @@
 		)
 		(uuid "93435507-8b5e-4c59-90cc-e4a3bf7cd9aa")
 	)
-	(label "col3"
-		(at 71.12 166.37 0)
+	(label "col1"
+		(at 55.88 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "9801b238-6721-4801-b79f-1976fbcd3e0b")
+		(uuid "935df42e-3882-4bae-9d43-cc5e4f782e8e")
 	)
 	(label "col3"
 		(at 76.2 26.67 90)
@@ -4892,7 +4679,7 @@
 		(uuid "9ddedf6d-86e7-4f78-b51a-da43d99e3384")
 	)
 	(label "row1"
-		(at 48.26 163.83 0)
+		(at 55.88 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4921,25 +4708,15 @@
 		)
 		(uuid "a4d42f59-e7fe-470f-9b2f-ed660bff531c")
 	)
-	(label "col6"
-		(at 71.12 173.99 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ae3833e3-93ca-411a-9047-8a1dbfb94086")
-	)
-	(label "col13"
-		(at 95.25 173.99 180)
+	(label "col12"
+		(at 105.41 180.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "b6bb87d4-dcbe-4741-af9f-6811ef761603")
+		(uuid "bb959726-e032-43a3-8c84-25b381f957f5")
 	)
 	(label "col5"
 		(at 109.22 26.67 90)
@@ -4961,15 +4738,15 @@
 		)
 		(uuid "c8f26dbf-ebb1-4cd8-af88-6125cde64e58")
 	)
-	(label "col8"
-		(at 95.25 161.29 180)
+	(label "col9"
+		(at 105.41 172.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "d31e9263-829b-4a0d-8ab9-f5abbdb31ca8")
+		(uuid "db2f914d-87c0-4ff1-8410-407e3e37763c")
 	)
 	(label "col10"
 		(at 191.77 26.67 90)
@@ -4980,6 +4757,26 @@
 			(justify left bottom)
 		)
 		(uuid "dc3a8093-fad4-41b2-982a-13a326896cc8")
+	)
+	(label "col6"
+		(at 55.88 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ddf8d61e-f1ed-4fa2-80ab-73b09f065b82")
+	)
+	(label "col3"
+		(at 55.88 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eed74bc9-77dc-418c-a7b5-59814ee183d6")
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
@@ -5174,7 +4971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 66.04 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -5277,7 +5074,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 33.02 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -5380,7 +5177,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 66.04 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -5723,7 +5520,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 132.08 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -6066,7 +5863,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 99.06 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -6169,7 +5966,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 148.59 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -6352,7 +6149,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 66.04 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -6455,7 +6252,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 66.04 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -6558,7 +6355,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 148.59 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -6661,7 +6458,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 99.06 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -6764,7 +6561,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 198.12 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -6867,7 +6664,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 49.53 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -6970,7 +6767,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 49.53 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -7073,7 +6870,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 115.57 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -7176,7 +6973,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 198.12 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -7359,7 +7156,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 181.61 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -7542,7 +7339,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 231.14 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -7645,7 +7442,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 231.14 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -7748,7 +7545,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 132.08 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -7931,7 +7728,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 247.65 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -8034,7 +7831,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 247.65 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -8099,6 +7896,103 @@
 			(project "big-keyboard"
 				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3"
 					(reference "D28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x07")
+		(at 66.04 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "41428eb8-ad6a-4474-9243-91043834688b")
+		(property "Reference" "J5"
+			(at 68.58 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "COLS_LEFT"
+			(at 68.58 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical"
+			(at 66.04 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 66.04 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "0a6c65d0-68d1-402d-a370-ab014142f0b7")
+		)
+		(pin "4"
+			(uuid "f2008e62-f3dc-4869-979f-0caddca0d878")
+		)
+		(pin "1"
+			(uuid "e0cb079d-e2c8-4eb0-a37b-902ef9a818a2")
+		)
+		(pin "2"
+			(uuid "4f34191a-ded8-40a1-8521-469097e0bea7")
+		)
+		(pin "7"
+			(uuid "2d408760-bcff-4805-8db7-82a7675338c2")
+		)
+		(pin "3"
+			(uuid "85a9ca2e-f17f-47fb-ae31-b5064592da74")
+		)
+		(pin "5"
+			(uuid "2002be72-41f2-4917-b3f7-aeb137bccf24")
+		)
+		(instances
+			(project "big-keyboard"
+				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -8217,7 +8111,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 132.08 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -8560,7 +8454,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 33.02 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -8743,7 +8637,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 66.04 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -8846,7 +8740,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 49.53 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -9189,7 +9083,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 247.65 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -9372,7 +9266,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 181.61 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -9715,7 +9609,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 99.06 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -9818,7 +9712,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 82.55 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -10161,7 +10055,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 198.12 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -10264,7 +10158,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 165.1 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -10527,7 +10421,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 115.57 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -10790,7 +10684,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 33.02 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -10861,122 +10755,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x07_Top_Bottom")
-		(at 81.28 168.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6d35c1ab-f684-4e54-865e-15db8d0e10ab")
-		(property "Reference" "J2"
-			(at 82.55 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "COLS"
-			(at 82.55 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x07_P2.54mm_Vertical"
-			(at 81.28 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, double row, 02x07, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 81.28 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "18425b9d-f982-4287-86bd-3c40a08cb598")
-		)
-		(pin "1"
-			(uuid "a0b042a7-5638-452a-adb8-2e0c27cb1c3f")
-		)
-		(pin "6"
-			(uuid "626c1027-e5d9-46cc-ac17-5c00453a874e")
-		)
-		(pin "4"
-			(uuid "f53f215a-e3b8-45c2-8d63-4ba4a6fbb984")
-		)
-		(pin "8"
-			(uuid "f6cde55d-285e-4dc2-9787-cc97f5cfccb6")
-		)
-		(pin "5"
-			(uuid "0ee97fe5-9b22-4de0-825a-1beff60fa961")
-		)
-		(pin "9"
-			(uuid "7228a646-c45d-40f1-9a69-bd83a97a84d4")
-		)
-		(pin "7"
-			(uuid "ade59b45-1920-4c29-a41a-695df8f4716c")
-		)
-		(pin "10"
-			(uuid "0da9644e-35fb-45d2-926e-543773f2f4ba")
-		)
-		(pin "11"
-			(uuid "c11860d2-2d8c-40e8-834b-302eeae2fce8")
-		)
-		(pin "13"
-			(uuid "085e930e-9c47-4af6-b875-64077c10a83d")
-		)
-		(pin "14"
-			(uuid "80a536df-cc00-43b2-97e8-4d8e87920933")
-		)
-		(pin "12"
-			(uuid "38621a56-3f00-4c8e-94a3-39566a6e7c1b")
-		)
-		(pin "3"
-			(uuid "37277d2c-553f-40df-af74-623df1ca4824")
-		)
-		(instances
-			(project "big-keyboard"
-				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D_Small")
 		(at 132.08 43.18 90)
 		(unit 1)
@@ -11009,7 +10787,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 132.08 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -11272,7 +11050,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 214.63 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -11535,7 +11313,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 115.57 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -11718,7 +11496,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 33.02 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -11901,7 +11679,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 247.65 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -12164,7 +11942,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 165.1 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -12587,7 +12365,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 82.55 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -13170,7 +12948,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 231.14 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -13353,7 +13131,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 198.12 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -13616,7 +13394,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 82.55 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -13799,7 +13577,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 99.06 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -13902,7 +13680,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 148.59 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -14325,7 +14103,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 115.57 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -14428,7 +14206,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 181.61 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -14531,7 +14309,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 33.02 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -14634,7 +14412,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 247.65 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -14817,7 +14595,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 49.53 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -15000,7 +14778,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 165.1 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -15072,7 +14850,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x05")
-		(at 58.42 168.91 0)
+		(at 66.04 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15082,7 +14860,7 @@
 		(dnp no)
 		(uuid "c915a78f-0bc6-4ee6-aa45-b93aa1fdc02a")
 		(property "Reference" "J1"
-			(at 52.07 157.226 0)
+			(at 59.69 147.066 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15093,7 +14871,7 @@
 			)
 		)
 		(property "Value" "ROWS"
-			(at 52.07 159.766 0)
+			(at 59.69 149.606 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15104,7 +14882,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
-			(at 58.42 168.91 0)
+			(at 66.04 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15115,7 +14893,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 168.91 0)
+			(at 66.04 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15126,7 +14904,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 58.42 168.91 0)
+			(at 66.04 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15353,7 +15131,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 181.61 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -15456,7 +15234,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 198.12 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -15559,7 +15337,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 148.59 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -15662,7 +15440,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 214.63 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -15765,7 +15543,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 148.59 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -15836,6 +15614,103 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x07")
+		(at 93.98 177.8 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da37288b-8a3c-433a-92c4-ac7ce1344492")
+		(property "Reference" "J6"
+			(at 91.44 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "COLS_RIGHT"
+			(at 91.44 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical"
+			(at 93.98 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 93.98 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "27749b8b-4441-477a-80a3-35db72ec541c")
+		)
+		(pin "4"
+			(uuid "889f56f1-fdb0-48a1-bc28-36032f5c236c")
+		)
+		(pin "1"
+			(uuid "fe8f8af1-b741-4530-b0b7-de0920911f12")
+		)
+		(pin "2"
+			(uuid "7b3cc7a9-29f8-4c7b-b2ac-1a0442e8eddb")
+		)
+		(pin "7"
+			(uuid "5869f163-49bc-4296-ae53-1e4a02e92a6e")
+		)
+		(pin "3"
+			(uuid "458928fb-85a8-4117-9c11-2648c1b5addf")
+		)
+		(pin "5"
+			(uuid "efb46533-ed7d-47ea-957f-20a95519385a")
+		)
+		(instances
+			(project "big-keyboard"
+				(path "/0f16c226-f889-4cad-ae8e-136eff2987a3"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Small")
 		(at 231.14 81.28 90)
 		(unit 1)
@@ -15868,7 +15743,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 231.14 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -16051,7 +15926,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 214.63 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -16234,7 +16109,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 82.55 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -16417,7 +16292,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 49.53 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -16600,7 +16475,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 82.55 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -16703,7 +16578,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 115.57 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -16886,7 +16761,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 181.61 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -17069,7 +16944,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 165.1 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -17172,7 +17047,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 214.63 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -17275,7 +17150,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 231.14 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -17378,7 +17253,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 214.63 100.33 90)
 			(hide yes)
 			(show_name no)
