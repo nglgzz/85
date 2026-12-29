@@ -14,6 +14,9 @@
   a lot, and I might as well keep my hand on the mouse then.
 - **Plate mount** - The switches (Cherry MX compatible) are mounted on a 1.5mm
   aluminum plate for extra rigidity.
+- **Framework controller board** - Has great connectivity features. Adding a
+  battery would make it work wireless and among other things it supports
+  connecting to multiple devices at once.
 
 <img alt="Big keyboard rev 1 open" src="./pics/85-open.jpg" width="600px">
 
@@ -28,6 +31,10 @@
   handsoldered to the controller. The numpad is connected via mouse bites to the
   rest of the board, so it can be broken off and be used standalone, or removed
   from the rest of the keyboard.
+
+- [Firmware](./firmware/README.md) - Fork of
+  [Shaedil/zmk-config-fw-cb](https://github.com/Shaedil/zmk-config-fw-cb) but
+  with the pinout and layout for this keyboard.
 
 ## Why?
 
@@ -47,3 +54,8 @@ actually enjoy using.
 - [Minimal ZMK configuration for the Framework controller board](https://github.com/Shaedil/zmk-config-fw-cb):
   Based my configuration off of this repo, made the firmware setup
   straightforward.
+
+## License
+
+The hardware is covered by the [CERN-OHL-W](./LICENSE) (weakly reciprocal) license, while the
+firmware is covered by the [MIT License](./firmware/LICENSE).
